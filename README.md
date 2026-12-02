@@ -3,7 +3,7 @@
 
 ## About
 
-ZeroTier Manager is a DankMaterialShell (DMS) bar widget that shows ZeroTier network status and provides quick actions to join, leave, and toggle default-route routing for networks from a compact popout.
+ZeroTier Manager is a Dux Shell (DMS) bar widget that shows ZeroTier network status and provides quick actions to join, leave, and toggle default-route routing for networks from a compact popout.
 
 ## Features
 
